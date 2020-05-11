@@ -1,2 +1,2 @@
-You can check UML Diagram in "Himanshu_Mishra_Merged_File_Of_All_Diagram" file stored in github.com/KavachNetworks/Himanshu_Mishra .
-You can check prototype of Home Page of e-commerce website in github.com/KavachNetworks/Himanshu_Mishra .
+You can check UML Diagram in "Himanshu_Mishra_Merged_File_Of_All_Diagram" file stored in https://github.com/KavachNetworks/Himanshu_Mishra .
+You can check prototype of Home Page of e-commerce website in https://github.com/KavachNetworks/Himanshu_Mishra .
